@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi, I'm Vipul 👋
 
-<!--
-**vipulsourabh/vipulsourabh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Marketing & Retail Media Analytics | SQL · BigQuery · Looker Studio
 
-Here are some ideas to get you started:
+I spent the last year and a half at METRO AG (Düsseldorf), building 
+retail media reporting infrastructure — integrating Criteo campaign 
+data into BigQuery and developing Looker Studio dashboards used by 
+marketing teams across European markets. My MBA thesis researched 
+retail media adoption in B2B commerce at the same company.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently based in Bengaluru, India, and open to Marketing 
+Analytics / Retail Media / Digital Analytics roles.
+
+**What you'll find in my repos:**
+- 📊 `sql-analytics-portfolio` — SQL Server data warehouse project, 
+  extended with independent exploratory and advanced analytics
+- 📈 `excel-analytics-portfolio` — Excel dashboards and data cleaning projects
+
+🔗 [LinkedIn](https://linkedin.com/in/vipulsourabh) 
